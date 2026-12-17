@@ -64,6 +64,7 @@ namespace OOP_Session04
 
             #endregion
 
+            #region Part 02 — Practical 
 
             #region Create Objects
 
@@ -170,6 +171,8 @@ namespace OOP_Session04
             Console.WriteLine("Interface Polymorphism Demonstrated Successfully.");
 
             #endregion
+            #endregion
+
         }
     }
 }

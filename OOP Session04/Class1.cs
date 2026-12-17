@@ -240,7 +240,7 @@ namespace OOP_Session04
                 get { return destinationCountry; }
                 set
                 {
-                    if (!string.IsNullOrWhiteSpace(value))
+                    if (string.IsNullOrWhiteSpace(value))
                         destinationCountry = value;
                 }
             }
@@ -300,11 +300,7 @@ namespace OOP_Session04
 
         public class PriorityInternationalShipment : InternationalShipment
         {
-            public PriorityInternationalShipment(string trackingCode, string description,
-                decimal weight, decimal deliveryFee, DeliveryAddress destination,
-                string destinationCountry, decimal customsFee)
-                : base(trackingCode, description, weight, deliveryFee,
-                      destination, destinationCountry, customsFee)
+            public PriorityInternationalShipment(string trackingCode, string description, decimal weight, decimal deliveryFee, DeliveryAddress destination,string destinationCountry, decimal customsFee): base(trackingCode, description, weight, deliveryFee,destination, destinationCountry, customsFee)
             {
             }
 
@@ -321,9 +317,7 @@ namespace OOP_Session04
                 get { return DeliveryFee + (Weight * 5); }
             }
 
-            public CompletedShipment(string trackingCode, string description,
-                decimal weight, decimal deliveryFee, DeliveryAddress destination)
-                : base(trackingCode, description, weight, deliveryFee, destination)
+            public CompletedShipment(string trackingCode, string description,decimal weight, decimal deliveryFee, DeliveryAddress destination): base(trackingCode, description, weight, deliveryFee, destination)
             {
             }
 
