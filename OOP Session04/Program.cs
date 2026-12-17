@@ -16,7 +16,7 @@ namespace OOP_Session04
             // that focuses on showing essential features of an object
             // while hiding unnecessary implementation details.
             // It helps simplify complex systems and makes code easier to understand.
-
+            //الـ Abstraction معناها إننا نظهر للمستخدم الحاجات المهمة بس، ونخفي تفاصيل تنفيذ الكود اللي مش محتاج يعرفها.
             //--------------*****------------------
 
             // b) Why is abstraction considered one of the four pillars of OOP?
@@ -25,7 +25,7 @@ namespace OOP_Session04
             // because it allows developers to focus on important details
             // while hiding unnecessary information.
             // This makes code easier to maintain, understand, and reuse.
-
+            //بتعتبر الـ Abstraction واحدة من  الأربعة للـ OOP لأنها بتخلي المطورين يركزوا على التفاصيل المهمة ويخفيوا المعلومات اللي مش ضرورية، وده بيخلي الكود أسهل في الصيانة والفهم وإعادة الاستخدام.
             //--------------*****------------------
 
             // Q2 Abstract Classes vs. Interfaces
@@ -36,12 +36,12 @@ namespace OOP_Session04
             // 1. An abstract class can have abstract methods and concrete methods.
             // 2. It can have fields, properties, and constructors.
             // 3. It is used as a common base class for related classes.
-
+            // الـ Abstract Class معناها إننا ممكن نعرف فيها Methods Abstract وConcrete، وكمان ممكن يكون فيها Fields وProperties وConstructors، وبتستخدم كـ Base Class مشترك للكلاسات اللي ليها علاقة ببعض.
             // Interface:
             // 1. An interface defines methods and properties that a class must implement.
             // 2. It cannot have instance fields or constructors.
             // 3. It is used to define a contract that different classes can follow.
-
+            // الـ Interface معناها إننا بنعرف فيها Methods وProperties اللي لازم الكلاس ينفذها، ومش ممكن يكون فيها Instance Fields أو Constructors، وبتستخدم لتعريف Contract مختلف الكلاسات ممكن تتبعه.
             //--------------*****------------------
 
             // b) When would you choose an Interface instead of an Abstract Class?
@@ -61,7 +61,7 @@ namespace OOP_Session04
 
             // YES, a class can implement multiple interfaces,
             // allowing it to follow multiple contracts.
-
+            //الـ C# مش بيدعم الـ Multiple Inheritance، يعني مش ممكن الكلاس يرث من أكتر من Abstract Class، لكن ممكن ينفذ أكتر من Interface، وده بيسمحله يتبع أكتر من Contract.
             #endregion
 
             #region Part 02 — Practical 
